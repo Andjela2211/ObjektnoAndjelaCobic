@@ -37,7 +37,7 @@ public class Test {
 		
 		System.out.println(l1.getStartPoint());
 		System.out.println(l1.getEndPoint());
-		System.out.println(l1.isSelected());
+		
 		
 	
 		System.out.println(l1.getStartPoint().getX());

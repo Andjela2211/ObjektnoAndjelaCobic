@@ -1,10 +1,13 @@
 package geometry;
 
+import java.awt.Graphics;
+
 public class Line {
 
 	private Point startPoint;
 	private Point endPoint;
-	private boolean selected;
+	
+	
 	
 	public Line() {
 		
@@ -17,7 +20,12 @@ public class Line {
 	
 	public Line (Point startPoint, Point endPoint, boolean selected) {
 		this(startPoint, endPoint);
-		this.selected = selected;
+		
+		
+	}
+	
+	public void draw (Graphics g) 	{
+		g.drawLine(startPoint.getX(), startPoint.getY(),endPoint.getX(),endPoint.getY());
 	}
 	
 	public double length() {
@@ -33,9 +41,7 @@ public class Line {
 		return endPoint;
 	}
 	
-	public boolean isSelected () {
-		return selected;
-	}
+	
 	
 	public void setStartPoint (Point startPoint) {
 		this.startPoint = startPoint;
@@ -45,7 +51,5 @@ public class Line {
 		this.endPoint = endPoint;
 	}
 	
-	public void setSecelted (boolean selected) {
-		this.selected = selected;
-	}
+	
 }
