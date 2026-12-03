@@ -42,6 +42,16 @@ public class testDrawing extends JPanel {
 		r2.draw(g);
 		c1.draw(g);
 		
+		g.setColor(Color.MAGENTA);
+		c1.moveBy(200 , 0);
+		c1.draw(g); 
+		
+		
+		g.setColor(Color.CYAN);
+		c1.moveTo(500, 300);
+		c1.draw(g);
+		
+		
 		}
 
 }

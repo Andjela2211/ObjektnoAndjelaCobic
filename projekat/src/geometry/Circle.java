@@ -4,8 +4,8 @@ import java.awt.Graphics;
 
 public class Circle extends Shape {
 	
-	private int radius;
-	private Point center;
+	protected  int radius;
+	protected Point center;
 	 
 	
 	public Circle() {
@@ -55,6 +55,27 @@ public class Circle extends Shape {
 
 		
 		
+	}
+
+	@Override
+	public void moveTo(int x, int y) {
+		center.moveTo(x, y);
+		
+	}
+
+	@Override
+	public void moveBy(int byX, int byY) {
+		center.moveBy(byX, byY);
+		
+	}
+
+	@Override
+	public int compareTo(Shape o) {
+		if(o instanceof Rectangle) {
+			Rectangle temp = (Rectangle)o;
+			return (int) (this.area() - temp.area());
+		}
+		return 0;
 	}
 
 	

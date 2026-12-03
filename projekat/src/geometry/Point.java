@@ -54,5 +54,28 @@ public class Point extends Shape{
 		g.drawLine(x, y +3, x, y-3);
 		
 	}
+
+	@Override
+	public void moveTo(int x, int y) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void moveBy(int byX, int byY) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public int compareTo(Shape o) {
+		if (o instanceof Point) {
+			Point temp = (Point)o;
+			Point coordinateStart = new Point(0,0);
+			return (int) (this.distance(coordinateStart)- temp.distance(coordinateStart));
+			
+		}
+		return 0;
+	}
 	
 }
